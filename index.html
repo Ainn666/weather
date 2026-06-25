@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎀 Glam Weather</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="weatherEffects" class="weather-effects"></div>
+
+  <div class="container">
+    <div class="top-controls">
+      <button class="icon-btn" onclick="getGPSWeather()" title="Use Current Location">📍</button>
+      <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" title="Toggle Dark Mode">🌙</button>
+    </div>
+
+    <h1>✨ Glam Weather</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="card">
+      <h2 id="city">—</h2>
+      <div id="weatherIcon" class="main-icon">✨</div>
+      <p id="temp" class="temp-display">—</p>
+      <p id="desc" class="desc-display">—</p>
+      <div class="details">
+        <p id="humidity">💧 Humidity: —</p>
+      </div>
+    </div>
+
+    <div class="hourly-container" id="hourlyContainer">
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
